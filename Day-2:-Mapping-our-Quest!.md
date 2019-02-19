@@ -22,3 +22,6 @@ Testing:
 Travis
 - Travis can be a bit of a pain 
 - deployment 
+
+### Trello
+![Imgur](https://i.imgur.com/SlEvwsN.png)
