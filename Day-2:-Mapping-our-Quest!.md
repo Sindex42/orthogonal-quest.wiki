@@ -12,10 +12,13 @@
 - import/export 
 - User stories for MVP 
 - Trello board nicely categorised 
+- Linting 
+- Learning blog is up to date
 
 ### What could improve
 Testing: 
 - Can we test for pygame? 
+- How can we test behaviour over state?
 Travis
 - Travis can be a bit of a pain 
-- 
+- deployment 
