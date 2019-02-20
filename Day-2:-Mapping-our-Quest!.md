@@ -30,7 +30,7 @@ Travis:
 - Travis can be a bit of a pain 
 - deployment 
 
-## Current Product
+## Current product
 
 ![Imgur](https://i.imgur.com/HtfUzpd.png)
 
