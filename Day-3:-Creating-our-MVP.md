@@ -37,7 +37,7 @@ Our Trello Board:
 
 ## Current product
 
-![Imgur](https://i.imgur.com/es6PU38.gifv)
+![Imgur](https://i.imgur.com/es6PU38.gif)
 
 ## Feelings towards goals
 
