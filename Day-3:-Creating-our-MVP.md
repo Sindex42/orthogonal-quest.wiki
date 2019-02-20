@@ -1,5 +1,31 @@
-Standup:
-- Met with Alice to discuss tests. Tried to work if we could test any UI elements.
+Morning Retro:
+- Met with Alice.
+  - Tried to work if we could test any UI elements.
+  - Discussed our workflow and goals with her.
+- Carried on our sprints.
 
+https://makersstudents.slack.com/files/UDP0R84SF/FGCE99J21/20190220_110151.jpg
 
-![Imgur](https://i.imgur.com/9aBMdYv.jpg
+Our Trello Board:
+![Imgur](https://i.imgur.com/9aBMdYv.jpg)
+
+Afternoon Retro:
+
+What went well
+Converting .txt to a map of walls
+Adding initial tests
+Getting hero to move
+Implementing hero into game
+Creating barriers at screenedge
+Alice meeting felt like validation of our direction
+Travis linting (pylint)
+
+What could improve?
+Connor's health
+Need more tests
+Importing files
+
+Goals
+Collision
+Finish MVP
+Agree post MVP direction
