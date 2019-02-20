@@ -35,6 +35,10 @@ Our Trello Board:
   - Finish MVP
   - Agree post MVP direction
 
+## Current product
+
+![Imgur](https://i.imgur.com/es6PU38.gifv)
+
 ## Feelings towards goals
 
 ![Imgur](https://i.imgur.com/shPqWuC.jpg)
