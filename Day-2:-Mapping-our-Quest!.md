@@ -30,12 +30,16 @@ Travis:
 - Travis can be a bit of a pain 
 - deployment 
 
-### Feelings towards goals
+## Current Product
+
+![Imgur](https://i.imgur.com/HtfUzpd.png)
+
+## Feelings towards goals
 
 ![Imgur](https://i.imgur.com/u2BvcwF.jpg)
 - Travis woes and testing conundrums made today feel less fun
 
-### Trello
+## Trello
 
 ![Imgur](https://i.imgur.com/SlEvwsN.png)
 
