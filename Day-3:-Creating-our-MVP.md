@@ -11,21 +11,21 @@ Our Trello Board:
 
 Afternoon Retro:
 
-What went well
-Converting .txt to a map of walls
-Adding initial tests
-Getting hero to move
-Implementing hero into game
-Creating barriers at screenedge
-Alice meeting felt like validation of our direction
-Travis linting (pylint)
+- What went well
+  - Converting .txt to a map of walls
+  - Adding initial tests
+  - Getting hero to move
+  - Implementing hero into game
+  - Creating barriers at screenedge
+  - Alice meeting felt like validation of our direction
+  - Travis linting (pylint)
 
-What could improve?
-Connor's health
-Need more tests
-Importing files
+- What could improve?
+  - Connor's health
+  - Need more tests
+  - Importing files
 
-Goals
-Collision
-Finish MVP
-Agree post MVP direction
+- Goals
+  - Collision
+  - Finish MVP
+  - Agree post MVP direction
