@@ -45,3 +45,6 @@ Our trello board after creating new User stories:
 ## Feelings towards goals
 ![Imgur](https://i.imgur.com/lEeChTi.jpg)
 ![Imgur](https://i.imgur.com/bwpXcl0.jpg)
+
+## Link needs to confront his enemies
+![](https://www.wiizelda.net/gallery/albums/userpics/10001/bokoblin.jpg)
