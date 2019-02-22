@@ -46,5 +46,23 @@ Our trello board after creating new User stories:
 ![Imgur](https://i.imgur.com/lEeChTi.jpg)
 ![Imgur](https://i.imgur.com/bwpXcl0.jpg)
 
+## Today's product journey
+
+Enemy sprite art
+
+![Imgur](https://i.imgur.com/UhOwsSi.png)
+
+Wall sprite art
+
+![Imgur](https://i.imgur.com/juH8zZ9.png)
+
+Hero death
+
+![Imgur](https://i.imgur.com/gzuRAuW.gif)
+
+Merged features
+
+![Imgur](https://i.imgur.com/yR8NivU.gif)
+
 ## Link needs to confront his enemies
 ![](https://www.wiizelda.net/gallery/albums/userpics/10001/bokoblin.jpg)
