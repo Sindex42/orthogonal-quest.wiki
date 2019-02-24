@@ -24,6 +24,6 @@ Multiple enemies
 
 ![Imgur](https://i.imgur.com/E5rKkZP.jpg)
 
-## Us in a Link nutshell
+## Us in a Link nutshell
 
 ![Imgur](https://i.imgur.com/LtHDxe1.png)
