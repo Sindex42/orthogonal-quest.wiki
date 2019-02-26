@@ -56,7 +56,7 @@ Attack animations
 
 Larger map
 
-![Imgur](https://i.imgur.com/c8njdQ3.gif)
+![Imgur](https://i.imgur.com/3Lyt727.gif)
 
 ## Us in a Link nutshell
 
