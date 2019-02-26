@@ -18,7 +18,7 @@ Updated Trello:
 
 ## Afternoon retro
 
-### What went well?
+### What went well?
 
 - Implemented hitbox, hero can kill enemy
 - Hero attack animations 
