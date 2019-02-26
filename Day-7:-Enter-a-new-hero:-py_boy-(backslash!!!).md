@@ -6,7 +6,7 @@ We began our day by dealing with our pull requests. Here's the result:
 
 ## Morning standup
 
-We started our week with a standup. We assessed our Trello and grouped remaining tickets with some new goals, sorting them into _priorities_ and _nice to haves_ for our final 2 day sprint. The plan was to give ourselves Wednesday to finish off remaining priorities if we needed more time.
+We assessed our Trello and grouped remaining tickets with some new goals, sorting them into _priorities_ and _nice to haves_ for our final 2 day sprint. The plan was to give ourselves Wednesday to finish off remaining priorities if we needed more time.
 
 Standup whiteboard:
 
