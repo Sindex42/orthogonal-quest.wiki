@@ -20,13 +20,13 @@ Boss!
 
 # What Could Improve
 
-Tests
-Python directories
-Refactoring sound effects
+* Tests
+* Python directories
+* Refactoring sound effects
 
 # Goals
 
-Tidy presentation 
-Refactoring?
-Switch
-Pub
+* Tidy presentation 
+* Refactoring?
+* Switch
+* Pub
